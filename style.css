@@ -1,0 +1,243 @@
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#0f172a;
+
+    color:white;
+
+}
+
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    width:100%;
+
+    padding:20px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.3);
+
+    backdrop-filter:blur(10px);
+
+}
+
+
+header ul{
+
+    display:flex;
+
+    gap:30px;
+
+    list-style:none;
+
+}
+
+
+header a{
+
+    color:white;
+
+    text-decoration:none;
+
+}
+
+
+.hero{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:80px;
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    #162143,
+
+    #59735a
+
+    );
+
+}
+
+
+/* AVATAR */
+
+.avatar-box{
+
+    width:300px;
+
+    height:300px;
+
+    border-radius:50%;
+
+    overflow:hidden;
+
+    border:5px solid #fff;
+
+    box-shadow:
+
+    0 0 40px rgba(255,255,255,.2);
+
+}
+
+
+.avatar-box img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+
+.hero-content{
+
+    max-width:600px;
+
+}
+
+
+.hero-content h1{
+
+    font-size:60px;
+
+}
+
+
+.hero-content span{
+
+    color:#d0ff41;
+
+}
+
+
+.hero-content h3{
+
+    margin-top:20px;
+
+    font-weight:400;
+
+}
+
+
+.hero-content p{
+
+    margin-top:20px;
+
+    line-height:1.8;
+
+}
+
+
+button{
+
+    margin-top:30px;
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+
+button:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+section{
+
+    padding:100px 8%;
+
+}
+
+
+section h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+}
+
+
+.card{
+
+    background:#1e293b;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:.3s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+#contact{
+
+    text-align:center;
+
+}
